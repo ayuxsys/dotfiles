@@ -21,4 +21,8 @@ alias ytmpdl='yt-dlp --yes-playlist -x --audio-format mp3 --audio-quality 0 --em
 alias ytdl='yt-dlp -f "bv*+ba/b" --merge-output-format mp4'
 alias ytpdl='yt-dlp --yes-playlist -f "bv*+ba/b" --merge-output-format mp4 -o "%(playlist_title)s/%(playlist_index)03d - %(title)s.%(ext)s"'
 
+# other
 alias wgetdl='wget -c --content-disposition'
+
+# usage: sshp user@host. Proxy = socks5://127.0.0.1:1080
+alias sshp='ssh -D 1080 -C -N'
