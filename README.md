@@ -21,6 +21,16 @@ update `~/.bashrc` (or `.zshrc`)
 source ~/dotfiles/.shellrc
 ```
 
+install zsh
+
+```sh
+sudo apt install zsh
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+ln -s "$HOME/dotfiles/.zshrc" "$HOME/.zshrc"
+chsh -S "$(where zsh)"
+ls ~/.oh-my-zsh/themes/
+```
+
 #### Prerequisites
 
 - [fzf](https://github.com/junegunn/fzf)
