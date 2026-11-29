@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# update
+alias udotfiles='rm -rf ~/dotfiles && git clone https://github.com/ayuxsys/dotfiles.git --depth=1 ~/dotfiles'
+
 # overrides
 alias mv='mv -i'
 alias cat='bat --paging never --decorations never --plain'
