@@ -8,6 +8,9 @@
 [pull]
     rebase = true
 
+[pager]
+    tag = false
+
 [alias]
     ac = "!git add -A && git commit -m"
     acp = "!f() { git add -A && git commit -m \"${1}\" && git push; }; f"
