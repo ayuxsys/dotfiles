@@ -12,3 +12,4 @@
     ac = "!git add -A && git commit -m"
     acp = "!f() { git add -A && git commit -m \"${1}\" && git push; }; f"
     acpd = "!f() { git add -A && git commit -m \"$(date)\" && git push; }; f"
+    pt = "!f() { git tag \"$1\" && git push origin \"$1\"; }; f"
