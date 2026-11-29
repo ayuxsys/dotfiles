@@ -25,10 +25,10 @@ install zsh
 
 ```sh
 sudo apt install zsh
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+git clone "https://github.com/ohmyzsh/ohmyzsh" ~/.oh-my-zsh --depth=1
 ln -s "$HOME/dotfiles/.zshrc" "$HOME/.zshrc"
-chsh -S "$(where zsh)"
-ls ~/.oh-my-zsh/themes/
+sudo usermod -s "$(which zsh)" "$USER"
+ls ~/.oh-my-zsh/themes/  # for listing available themes
 ```
 
 #### Prerequisites
