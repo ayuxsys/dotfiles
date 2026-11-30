@@ -17,3 +17,6 @@
     acpd = "!f() { git add -A && git commit -m \"$(date)\" && git push; }; f"
     pt = "!f() { git tag \"$1\" && git push origin \"$1\"; }; f"
     nuke = "!f() { git reset --hard \"$1\" && git clean -fd; }; f"
+
+    # usage: git apt v0.1.2
+    apt = "!f() { git add -A && git commit -m \"$(date)\" && git push && git tag \"$1\" && git push origin \"$1\"; }; f"
