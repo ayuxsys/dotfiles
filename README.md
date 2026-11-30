@@ -26,9 +26,15 @@ install zsh
 ```sh
 sudo apt install zsh
 git clone "https://github.com/ohmyzsh/ohmyzsh" ~/.oh-my-zsh --depth=1
-ln -s "$HOME/dotfiles/.zshrc" "$HOME/.zshrc"
+cp "$HOME/dotfiles/.zshrc" "$HOME/.zshrc"
 sudo usermod -s "$(which zsh)" "$USER"
 ls ~/.oh-my-zsh/themes/  # for listing available themes
+```
+
+in `~/.tmux.conf`
+
+```conf
+source-file ~/dotfiles/.tmux.conf
 ```
 
 #### Prerequisites
