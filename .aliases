@@ -6,7 +6,7 @@ alias udotfiles='rm -rf ~/dotfiles && git clone https://github.com/ayuxsys/dotfi
 # overrides
 alias mv='mv -i'
 alias cat='bat --paging never --decorations never --plain'
-alias catlias='cat ~/dotfiles/.aliases'
+alias catalias='cat ~/dotfiles/.aliases'
 
 # fzf
 alias dirf='fd -H -t d | fzf'
